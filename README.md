@@ -60,3 +60,7 @@ paper-study/
 - The Illustrated Transformer (Jay Alammar) — 그림으로 직관 잡기
 - The Annotated Transformer (Harvard NLP) — 코드로 구현한 논문
 - Let's build GPT / nanoGPT (Andrej Karpathy) — 직접 만들어보기
+
+## 라이선스
+
+03OhI가 저작권을 보유한 기여분에는 [GNU Affero General Public License v3.0](LICENSE) (`AGPL-3.0-only`)가 적용됩니다. 인용한 논문과 외부 그림·코드에는 원저작자의 이용 조건이 적용됩니다.
