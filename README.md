@@ -52,8 +52,11 @@ paper-study/
 └── <논문-이름>/
     ├── README.md              # 논문 정리 노트 (템플릿 복사해서 작성)
     ├── figures/               # 직접 그린 구조도, 캡처 이미지
-    └── code/                  # 구현/실험 코드
+    └── handwritten/           # 종이·굿노트에 손으로 쓴 기록 (사진, 내보낸 이미지)
 ```
+
+구현 코드는 [paper-implementations](https://github.com/03OhI/paper-implementations) 저장소에 따로 둡니다.
+노트에는 읽은 내용을 간략히 정리하고, 손으로 쓴 기록과 구현 기록 링크를 붙입니다.
 
 ## 참고 자료
 
