@@ -80,6 +80,16 @@ paper-study/
     └── reimplement/           # 마지막 재구현
 ```
 
+### 파일 이름 규칙
+
+- 논문 폴더: 영어 소문자와 하이픈. 예: `batch-normalization`, `attention-is-all-you-need`
+- 손글씨: `handwritten/<날짜>_<내용>.jpg`. 예: `2026-12-25_식1-유도.jpg`. 사진은 긴 변 2000px 이하로 줄여서 올린다.
+- 부품 연습: `practice/<번호>_<부품>.py`. 번호는 `DESIGN.md`의 부품 순서. 예: `01_bn_forward.py`
+- 응용 연습: 같은 번호에 `_ex1`, `_ex2`를 붙인다. 예: `01_bn_forward_ex2.py`. `LOG.md` 표의 파일 칸에 이 이름을 적는다.
+- 재구현: `reimplement/` 안의 파일 구성은 `DESIGN.md`에 적은 대로 직접 정한다. 결과 그림은 `figures/`에 둔다.
+- 데이터와 학습된 가중치는 올리지 않는다 (`data/`는 `.gitignore`에 있다).
+- 커밋은 부품 하나, 연습 하나 단위로. 예: `bn: forward 부품 연습`, `bn: forward 응용 2`, `bn: 노트 3장 정리`
+
 ## 참고 자료
 
 - The Illustrated Transformer (Jay Alammar) — 그림으로 직관 잡기
