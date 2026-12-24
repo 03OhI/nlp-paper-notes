@@ -7,19 +7,34 @@
 
 ## 진행 현황
 
-| # | 논문 | 키워드 | 분야 | 상태 | 노트 |
-|---|------|--------|------|------|------|
-| 1 | Attention Is All You Need | Transformer | Architecture | 진행 중 | [노트](./attention-is-all-you-need/) |
-| 2 | Deep Residual Learning for Image Recognition | Residual connection | ML Technique | 예정 | - |
-| 3 | Layer Normalization | LayerNorm | ML Technique | 예정 | - |
-| 4 | Batch Normalization: Accelerating Deep Network Training... | Batch norm | ML Technique | 예정 | - |
-| 5 | Dropout: A Simple Way to Prevent Neural Networks from Overfitting | Dropout | ML Technique | 예정 | - |
-| 6 | Adam: A Method for Stochastic Optimization | Adam | Optimization | 예정 | - |
-| 7 | Decoupled Weight Decay Regularization | AdamW | Optimization | 예정 | - |
-| 8 | Improving Language Understanding by Generative Pre-Training | GPT-1 | Language Model | 예정 | - |
-| 9 | BERT: Pre-training of Deep Bidirectional Transformers... | BERT | Language Model | 예정 | - |
+논문 전체를 한눈에 보는 표입니다. 한 줄이 논문 하나이고, 칸이 단계입니다. 끝낸 단계는 해당 파일로 가는 링크로 바꿉니다.
 
-> 상태 표기: `예정` / `진행 중` / `완료`
+| # | 논문 | 키워드 | 분야 | 읽기 | 손글씨 | 설계 | 연습 | 재구현 | 한 줄로 |
+|---|------|--------|------|------|--------|------|------|--------|---------|
+| 1 | Attention Is All You Need | Transformer | Architecture | [진행 중](./attention-is-all-you-need/) | - | - | - | - | |
+| 2 | Deep Residual Learning for Image Recognition | Residual connection | ML Technique | - | - | - | - | - | |
+| 3 | Layer Normalization | LayerNorm | ML Technique | - | - | - | - | - | |
+| 4 | Batch Normalization: Accelerating Deep Network Training... | Batch norm | ML Technique | - | - | - | - | - | |
+| 5 | Dropout: A Simple Way to Prevent Neural Networks from Overfitting | Dropout | ML Technique | - | - | - | - | - | |
+| 6 | Adam: A Method for Stochastic Optimization | Adam | Optimization | - | - | - | - | - | |
+| 7 | Decoupled Weight Decay Regularization | AdamW | Optimization | - | - | - | - | - | |
+| 8 | Improving Language Understanding by Generative Pre-Training | GPT-1 | Language Model | - | - | - | - | - | |
+| 9 | BERT: Pre-training of Deep Bidirectional Transformers... | BERT | Language Model | - | - | - | - | - | |
+
+> 칸 표기: `-` 예정 / `진행 중` / 끝나면 링크 (`[노트](./폴더/)`, `[사진 3장](./폴더/handwritten/)`, `[지도](./폴더/DESIGN.md)`, `[기록](./폴더/LOG.md)`, `[코드](./폴더/reimplement/)`)
+> "한 줄로"에는 재구현까지 끝낸 뒤 그 논문을 내 말로 한 문장 적습니다.
+
+논문을 가로질러 보는 표는 두 가지입니다.
+
+- 이 표: 논문마다 어디까지 했는지
+- [concepts.md](./concepts.md): 구현하며 익힌 PyTorch 구조 개념이 어느 논문에서 나왔고 어디서 다시 썼는지
+
+### 논문을 추가할 때
+
+1. 논문 폴더를 만든다 (영어 소문자와 하이픈).
+2. 양식 세 개를 복사한다: `paper-note-template.md` → `README.md`, `design-template.md` → `DESIGN.md`, `log-template.md` → `LOG.md`
+3. 위 표에 한 줄을 추가한다. 번호는 읽는 순서가 아니라 추가한 순서다.
+4. 표가 20줄을 넘으면 분야별로 표를 나눈다 (Architecture, ML Technique, Optimization, Language Model ...). 폴더는 옮기지 않는다.
 
 ---
 
@@ -70,6 +85,7 @@ paper-study/
 ├── paper-note-template.md     # 논문 노트 양식
 ├── design-template.md         # 구현 지도 양식
 ├── log-template.md            # 연습 기록 양식
+├── concepts.md                # 논문을 가로질러 보는 PyTorch 개념 색인
 └── <논문-이름>/
     ├── README.md              # 논문 정리 노트 (간략 정리, 손글씨 기록, 구현 기록)
     ├── figures/               # 직접 그린 구조도, 캡처 이미지
