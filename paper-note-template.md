@@ -54,7 +54,7 @@
 |      |             |      |                   |
 
 ## 11. 직접 구현 기록
-<!-- 코드는 paper-implementations 저장소에 둔다. 여기에는 링크와 한 줄 소감만 -->
-- 구현 지도:
-- 연습 기록:
+<!-- 같은 폴더의 DESIGN.md, LOG.md, practice/, reimplement/ 를 가리킨다 -->
+- 구현 지도: [DESIGN.md](./DESIGN.md)
+- 연습 기록: [LOG.md](./LOG.md)
 - 재구현 결과 (논문의 그림·표와 비교):
